@@ -2,7 +2,7 @@ Daimler AG, a group of companies, is one of the worldwide leading organizations 
 
 The Data & Analytics platform (hereafter referred to as the DnA or “platform”) is one of the first FOSS Mercedes Benz projects. On a company level, the main objective of this product is to enable all Data Scientists and non, create Machine and/or Deep Learning (ML/DL) models in an effective, efficient and compliant way. More specifically, the DnA platform is aiming to constitute a toolkit that allows anyone to create, manage and share ML solutions without spending time on unnecessary and unrelated to ML, configuration steps. That also includes GDPR compliant data access -when the platform is used internally.
 
-The application consists of two main parts: (Screenshots - allowed?) 
+The application consists of two main parts:
 1.	The Solution section, where you can create, manage, share and access other solutions.
 2.	The Workspace section, where you can:
  
