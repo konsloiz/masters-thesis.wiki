@@ -16,6 +16,8 @@ This Master’s Thesis is related to the utilization, and the optimization of th
 
 Several reasons can lead to this situation. The local development and training of a Machine Learning solution is only the first step before the company, and any community can practically utilize the model. Further steps include the packaging of the application -probably to a container-, scaling-out, tuning, instrumenting, and maybe automating the whole process (Figure 1). The problem arising here is that while writing code and creating a model in Jupyter Notebook is a simple -implementation-wise- process, everything else is not. The development of an ML solution in the workspace may require only a couple of Data Scientists -if not only one- and the developing time can be counted in weeks. In contrast, that is not the case with the subsequent steps. Data Scientists usually dont (they are not required to) have the necessary developer skills to deploy their models. Consequently, they often must work for months together with developers and software engineers not on the actual solution but its configuration. That translates to costs in time, effort, resources, and a priori in money.  
 
+![Figure 1](https://i.ibb.co/pXxN7T4/image-2021-09-06-135647.png)
+
 The main goal of this thesis is to study, discover, develop and implement a possible solution to the aforementioned problem, by automating the deployment steps inside the Jupyter Notebook. The outline of an ideal solution is the following: 
 
 _A Data Scientist can utilize the usage of the DnA platform by writing his code in the Jupyter Notebook and being able to deploy hers/his model as a microservice with only one click of a button._
