@@ -1,1 +1,1 @@
-![HFT Stuttgart](https://yt3.ggpht.com/ytc/AKedOLSRFu5DPNiMBniHH1pwKqJmsZYPdj6OC7XgnW0zrA=s900-c-k-c0x00ffffff-no-rj)
+<img src="https://yt3.ggpht.com/ytc/AKedOLSRFu5DPNiMBniHH1pwKqJmsZYPdj6OC7XgnW0zrA=s900-c-k-c0x00ffffff-no-rj" width="250"/>
