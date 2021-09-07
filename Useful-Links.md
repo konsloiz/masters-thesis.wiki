@@ -12,3 +12,7 @@
 
 [How Open Source Tools Can Benefit Industry](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4786952)
 
+[Why Open Source software can succeed](https://www.sciencedirect.com/science/article/pii/S0048733303000519)
+
+
+
