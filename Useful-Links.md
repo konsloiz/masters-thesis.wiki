@@ -28,6 +28,10 @@
 
 [From Monolithic Systems to Microservices: A Comparative Study of Performance](https://www.mdpi.com/2076-3417/10/17/5797)
 
+[Microservices in Industry: Insights into Technologies, Characteristics, and Software Quality](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8712375)
+
+[The Pains and Gains of Microservices: A Systematic Grey Literature Review](https://www.researchgate.net/publication/327923070_The_Pains_and_Gains_of_Microservices_A_Systematic_Grey_Literature_Review)
+
 
 ## DevOps
 
