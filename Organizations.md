@@ -1,0 +1,1 @@
+![](https://automarken-liste.com/wp-content/uploads/2021/02/Mercedes-Benz-Logo.png)
