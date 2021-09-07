@@ -1,7 +1,7 @@
-# Videos ![](https://cdn.icon-icons.com/icons2/2119/PNG/512/social_youtube_video_icon_131210.png)
+# Videos <img src="https://cdn.icon-icons.com/icons2/2119/PNG/512/social_youtube_video_icon_131210.png" width="30"/>
 [Productionizing Machine Learning with a Microservices Architecture](https://www.youtube.com/watch?v=P6m2Z8WdsBk)
 
-# Papers
+# Papers <img src="https://i.ibb.co/rsvM85Y/paper.png" width="33"/>
 > You can access all the papers in pdf format [here](https://www.dropbox.com/sh/phymv95ygm54hou/AABmG-BXkp-IEnQTI32NONLOa?dl=0)
 
 ## FOSS
