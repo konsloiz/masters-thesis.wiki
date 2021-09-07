@@ -2,3 +2,12 @@
 
 
 > You can view the current progress of the Thesis here: [Master's Thesis](https://www.overleaf.com/read/nkyzndfzmthn)
+
+**Table of Contents**
+
+[1. Outline and Schedule](https://github.com/konsloiz/masters-thesis/wiki/1.-Outline-and-Schedule)
+
+[2. Task Description](https://github.com/konsloiz/masters-thesis/wiki/2.-Task-Description)
+
+[3. Useful Links](https://github.com/konsloiz/masters-thesis/wiki/3.-Useful-Links)
+
