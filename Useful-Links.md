@@ -2,6 +2,7 @@
 [Productionizing Machine Learning with a Microservices Architecture](https://www.youtube.com/watch?v=P6m2Z8WdsBk)
 
 # Papers
+> You can access all the papers in pdf format [here](https://www.dropbox.com/sh/phymv95ygm54hou/AABmG-BXkp-IEnQTI32NONLOa?dl=0)
 
 ## FOSS
 [Open Source Software in Industry](https://ieeexplore.ieee.org/abstract/document/4497764)
