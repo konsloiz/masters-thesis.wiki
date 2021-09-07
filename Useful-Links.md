@@ -18,6 +18,21 @@
 
 ## Microservices
 
+[Microservices: The Journey So Far and Challenges Ahead](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8354433)
+
+[Microservices](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8354423)
+
+[The Design and Architecture of Microservices](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7742259)
+
+[Challenges in Delivering Software in the Cloud as Microservices](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7742281)
+
+[From Monolithic Systems to Microservices: A Comparative Study of Performance](https://www.mdpi.com/2076-3417/10/17/5797)
+
+
+## DevOps
+
+[Microservices: Architecting for Continuous Delivery and DevOp](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8417115)
+
 
 
 
