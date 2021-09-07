@@ -1,4 +1,4 @@
-# Videos
+# Videos ![](https://cdn.icon-icons.com/icons2/2119/PNG/512/social_youtube_video_icon_131210.png)
 [Productionizing Machine Learning with a Microservices Architecture](https://www.youtube.com/watch?v=P6m2Z8WdsBk)
 
 # Papers
