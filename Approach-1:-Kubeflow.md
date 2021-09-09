@@ -1,4 +1,6 @@
-<img src="https://user-images.githubusercontent.com/5319646/37641015-10cb00f6-2c53-11e8-9195-65f2dbc60955.jpg" width="100"/>
+<img src="https://techblog.fexcofts.com/wp-content/uploads/2019/05/kubeflow.png" width="200"/>
+<img src="https://raw.githubusercontent.com/kubeflow-kale/kale/master/docs/imgs/kale_logo.png" width="150"/>
+
 
 # 1. Introduction: A high-level overview of Kubeflow
 
@@ -16,3 +18,50 @@ The following diagram shows Kubeflow as a platform for arranging the components 
 
 Everything is built on top of Kubernetes so you can run the workflows across multiple environments.
 
+# 2. A typical ML Workflow
+
+![](https://i.imgur.com/FGJJr0G.png)
+
+# 3. But first: Pipelines
+
+**[Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/overview/pipelines-overview/)** exists because Data Science and ML are inherently pipeline processes
+
+Data science is inherently a pipeline workflow, from data preparation to training and deployment, every ML project is organized in these logical steps. Without enforcing a strict pipeline structure to Data Science projects, it is often too easy to create messy code, with complicated data and code dependencies and hard to reproduce results. Kubeflow Pipelines is an excellent tool to drive data scientists to adopt a disciplined (“pipelined”) mindset when developing ML code and scaling it up in the Cloud.
+
+![](https://i.imgur.com/EKQwupW.png)
+
+So, the Kubeflow Pipelines’ Python SDK is a great tool to automate the creation of these pipelines, especially when dealing with complex workflows and production environments.
+
+**Benefits of running a Notebook as a Pipeline**
+
+● The steps of the workflow are clearly defined
+
+● Parallelization & isolation
+
+   - Hyperparameter tuning
+
+● Data versioning
+
+● Different infrastructure requirements
+
+   - Different hardware (GPU/CPU)
+
+
+
+
+
+
+**BUT!**
+
+ML researchers or Data Scientists that don’t have strong software engineering expertise, so KFP can be perceived as **too complex and hard to use**. Data Science is often a matter of prototyping new ideas, exploring new data and models, experimenting fast and iteratively. Usually, the experimentation phase often happens directly in Jupyter Notebooks, where a Data Scientist exploits the power of interactivity and visualizations of Jupyter. Then, refactoring a messy Notebook to an organized KFP pipeline can be a challenging and time-consuming task.
+
+**SO WHAT CAN WE DO?**
+
+
+# 3. A high-level model of the approach
+
+![](https://i.imgur.com/cxmNzW0.png)
+
+***
+
+_Disclaimer: Original idea, including information and figures is based on: [From Notebook to Kubeflow Pipelines to KFServing: the Data Science Odyssey - Karl Weinmeister, Google & Stefano Fioravanzo, Arrikto](https://kccncna20.sched.com/event/ekFQ)_
