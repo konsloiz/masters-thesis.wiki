@@ -57,8 +57,9 @@ ML researchers or Data Scientists that don’t have strong software engineering 
 
 **SO WHAT CAN WE DO?**
 
+# 3. KALE
 
-# 3. A high-level model of the approach
+# 4. A high-level model of the approach
 
 ![](https://i.imgur.com/cxmNzW0.png)
 
