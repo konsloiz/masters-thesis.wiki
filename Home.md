@@ -11,5 +11,5 @@
 
 [3. Useful Links](https://github.com/konsloiz/masters-thesis/wiki/3.-Useful-Links)
 
-[ 4. Approach 1 [Kale] ](https://github.com/konsloiz/masters-thesis/wiki/4.-Approach-1:-Kubeflow-Pipelines-&-KALE)
+[ 4. Approach 1: Kubeflow Pipelines & KALE ](https://github.com/konsloiz/masters-thesis/wiki/4.-Approach-1:-Kubeflow-Pipelines-&-KALE)
 
