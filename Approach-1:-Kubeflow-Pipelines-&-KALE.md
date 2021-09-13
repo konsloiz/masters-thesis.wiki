@@ -103,4 +103,4 @@ Kale takes as input the annotated Jupyter Notebook and generates a standalone Py
 
 ***
 
-_Disclaimer: Original idea, including information and figures is based on: [From Notebook to Kubeflow Pipelines to KFServing: the Data Science Odyssey - Karl Weinmeister, Google & Stefano Fioravanzo, Arrikto](https://kccncna20.sched.com/event/ekFQ)_ & _[Automating Jupyter Notebook Deployments to Kubeflow Pipelines with Kale - Stefano Fioravanzo](https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f)_
+_Disclaimer: Original idea, including information and figures based on: [From Notebook to Kubeflow Pipelines to KFServing: the Data Science Odyssey - Karl Weinmeister, Google & Stefano Fioravanzo, Arrikto](https://kccncna20.sched.com/event/ekFQ)_ & _[Automating Jupyter Notebook Deployments to Kubeflow Pipelines with Kale - Stefano Fioravanzo](https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f)_
