@@ -46,7 +46,9 @@ So, the Kubeflow Pipelines’ Python SDK is a great tool to automate the creatio
 
    - Different hardware (GPU/CPU)
 
-
+![](https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,c_fill,w_720/https://lh6.googleusercontent.com/LJOpFT7GuN9g6lanWTxqU78M-FHGPXTTpMJD9Z2fHSfg0-NcqK3i0VyfnDIcFgcnmEG71jqCGNML_HwT1oHj0V_DlpkfhS9CeApbs-MkCCjkFATViqWFuXUBTZF8-05-1MBYtQp8)
+![](https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,c_fill,w_720/https://lh5.googleusercontent.com/hpAe-FJbhQKoHxtECGf4OI8eRAjPhPIApyaKKIDP8Fr-Jt--U-XUYBSsXHP9_yb9GpIUrwIB5RiSrWgpMkfKeeg6okMvi-pUaYbYGljyUYX7CHJHkNTpMEdi1oInk2YkuX1-ajcn)
+![](https://miro.medium.com/max/2000/1*bncoqsrhRttoda6cL3eAgQ.jpeg)
 
 
 
@@ -58,6 +60,9 @@ ML researchers or Data Scientists that don’t have strong software engineering 
 **SO WHAT CAN WE DO?**
 
 # 4. KALE
+
+![](https://miro.medium.com/max/2400/1*1Hzy8Z2iwa4Eld13qp-hnw.png)
+![](https://miro.medium.com/max/2400/1*dLmr4D5WMiM8E3S7mt1r7Q.png)
 
 # 5. A high-level model of the approach
 
