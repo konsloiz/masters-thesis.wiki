@@ -95,7 +95,7 @@ Kale takes as input the annotated Jupyter Notebook and generates a standalone Py
    * Kale, a tool to convert general-purpose Jupyter Notebooks to Kubeflow Pipelines workflows (GitHub)
    * Arrikto’s Rok, a data management software for data versioning and reproducibility  <--- this is licensed
 
-_**  Can we install/use Kale without using Rok?**_ <--- under investigation
+_**Can we install/use Kale without using Rok?**_ <--- under investigation
 
 # 5. A high-level model of the approach
 
