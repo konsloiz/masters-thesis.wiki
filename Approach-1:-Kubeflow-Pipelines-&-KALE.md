@@ -73,11 +73,29 @@ Kale takes as input the annotated Jupyter Notebook and generates a standalone Py
 
 ![](https://miro.medium.com/max/2400/1*VG19kKPrKLa2vbnPIZva9g.png)
 
-**Kale JupyterLab extension: ** The extension provides a convenient Kubeflow specific left panel, where the user can set pipeline metadata and assign the Notebook’s cells to specific pipeline steps, as well as defining dependencies and merge multiple cells together. In this way, a Data Scientist can go from prototyping on a local laptop to a Kubeflow Pipelines workflow without ever interacting with the command line or additional SDKs.
+**Kale JupyterLab extension:** The extension provides a convenient Kubeflow specific left panel, where the user can set pipeline metadata and assign the Notebook’s cells to specific pipeline steps, as well as defining dependencies and merge multiple cells together. In this way, a Data Scientist can go from prototyping on a local laptop to a Kubeflow Pipelines workflow without ever interacting with the command line or additional SDKs.
 
 ![](https://miro.medium.com/max/2400/1*dLmr4D5WMiM8E3S7mt1r7Q.png)
 ![](https://miro.medium.com/max/2400/1*1Hzy8Z2iwa4Eld13qp-hnw.png)
 
+**Main Challenges**
+
+1. Kubeflow is complex - but we need Kubeflow Pipelines. What can we do?
+
+   KFP is available as a standalone deployment: [Instructions to deploy Kubeflow Pipelines standalone to a cluster](https://www.kubeflow.org/docs/components/pipelines/installation/standalone-deployment/) - Kudos to Jan for the idea
+
+2. KALE is published on [GitHub](https://github.com/kubeflow-kale/kale), so theoretically it can be installed on JupyterHub BUT: How can it be "connected" to the KFPs? 
+
+   Run JupyterHub and KFP on the same cluster - Kudos to Jan for the idea
+
+3. **MAIN challenge:** Arrikto suggests/distributes Kale in a bundle called [MiniKF](https://www.kubeflow.org/docs/distributions/minikf/minikf-gcp/) which includes:
+
+   * Kubernetes (using Minikube)
+   * Kubeflow
+   * Kale, a tool to convert general-purpose Jupyter Notebooks to Kubeflow Pipelines workflows (GitHub)
+   * Arrikto’s Rok, a data management software for data versioning and reproducibility  <--- this is licensed
+
+_**  Can we install/use Kale without using Rok?**_ <--- under investigation
 
 # 5. A high-level model of the approach
 
