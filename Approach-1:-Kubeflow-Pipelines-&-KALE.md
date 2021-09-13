@@ -78,7 +78,7 @@ Kale takes as input the annotated Jupyter Notebook and generates a standalone Py
 ![](https://miro.medium.com/max/2400/1*dLmr4D5WMiM8E3S7mt1r7Q.png)
 ![](https://miro.medium.com/max/2400/1*1Hzy8Z2iwa4Eld13qp-hnw.png)
 
-**Main Challenges**
+**Challenges**
 
 1. Kubeflow is complex - but we need Kubeflow Pipelines. What can we do?
 
@@ -95,7 +95,7 @@ Kale takes as input the annotated Jupyter Notebook and generates a standalone Py
    * Kale, a tool to convert general-purpose Jupyter Notebooks to Kubeflow Pipelines workflows (GitHub)
    * Arrikto’s Rok, a data management software for data versioning and reproducibility  <--- this is licensed
 
-_**Can we install/use Kale without using Rok?**_ <--- under investigation
+   _**Can we install/use Kale without using Rok?**_ <--- under investigation
 
 # 5. A high-level model of the approach
 
