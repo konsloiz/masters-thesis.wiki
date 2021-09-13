@@ -61,8 +61,23 @@ ML researchers or Data Scientists that don’t have strong software engineering 
 
 # 4. KALE
 
-![](https://miro.medium.com/max/2400/1*1Hzy8Z2iwa4Eld13qp-hnw.png)
+**Translating a Jupyter Notebook directly into a KFP**
+
+The main idea behind Kale is to exploit the JSON structure of Notebooks to annotate them, both at the Notebook level (Notebook metadata) and at the single Cell level (Cell metadata). These annotations allow to:
+
+* Assign code cells to specific pipeline components
+* Merge together multiple cells into a single pipeline component
+* Define the (execution) dependencies between them
+
+Kale takes as input the annotated Jupyter Notebook and generates a standalone Python script that defines the KFP pipeline
+
+![](https://miro.medium.com/max/2400/1*VG19kKPrKLa2vbnPIZva9g.png)
+
+**Kale JupyterLab extension: ** The extension provides a convenient Kubeflow specific left panel, where the user can set pipeline metadata and assign the Notebook’s cells to specific pipeline steps, as well as defining dependencies and merge multiple cells together. In this way, a Data Scientist can go from prototyping on a local laptop to a Kubeflow Pipelines workflow without ever interacting with the command line or additional SDKs.
+
 ![](https://miro.medium.com/max/2400/1*dLmr4D5WMiM8E3S7mt1r7Q.png)
+![](https://miro.medium.com/max/2400/1*1Hzy8Z2iwa4Eld13qp-hnw.png)
+
 
 # 5. A high-level model of the approach
 
