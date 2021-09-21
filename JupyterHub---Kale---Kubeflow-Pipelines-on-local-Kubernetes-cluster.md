@@ -6,6 +6,9 @@ Follow this [guide](https://zero-to-jupyterhub.readthedocs.io/en/latest/)
 
 Recommended Helm JupyterHub chart: `helm install jhub-datascience jupyterhub/jupyterhub --version=v0.11.0 -f config.yaml -n jupyter --timeout 180s`
 
+To allow git-cloning, run in a terminal from a notebook server:
+
+`git config --global http.sslverify false`
 
 _Important: Due to Kale compatibility reasons (can run on "jupyterlab>=2.0.0,<3.0.0"), install any [ Helm JupyterHub chart](https://jupyterhub.github.io/helm-chart/) >=0.10.0,<=0.11.0
 
