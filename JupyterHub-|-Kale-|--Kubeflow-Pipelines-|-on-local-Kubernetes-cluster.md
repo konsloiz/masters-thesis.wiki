@@ -40,9 +40,13 @@ Follow this [guide](https://www.kubeflow.org/docs/components/pipelines/installat
 
 `kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/env/dev?ref=$PIPELINE_VERSION"`
 
-`kubectl port-forward -n kubeflow svc/ml-pipeline-ui 8090:80`
+`kubectl port-forward -n kubeflow svc/ml-pipeline-ui 8080:80`
 
-Open the Kubeflow Pipelines UI at http://localhost:8090/
+Open the Kubeflow Pipelines UI at http://localhost:8080/
+
+## Possible solution
+
+[[Multi User] failed to call kfp.Client().create_run_from_pipeline_func in in-cluster juypter notebook #4440](https://github.com/kubeflow/pipelines/issues/4440)
 
 
 
