@@ -24,5 +24,7 @@ You can access the Kubeflow Pipelines UI at http://localhost:8888/
 
 ## Some notebooks - to test
 
-1. Open-Vaccine
-2. Titanic
+1. [Open-Vaccine](https://github.com/konsloiz/masters-thesis/blob/main/open-vaccine.ipynb)
+2. [Titanic](https://github.com/konsloiz/masters-thesis/blob/main/titanic_dataset_ml.ipynb)
+
+
