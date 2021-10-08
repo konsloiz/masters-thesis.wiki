@@ -12,7 +12,7 @@ You can access the Kubeflow Pipelines UI at http://localhost:8080/
 
 ## 2. JupyterHub
 
-Important! You need to use this config.yaml
+Important! You need to use [this config.yaml](https://github.com/konsloiz/masters-thesis/blob/main/config.yaml)
 
 `helm install jupyter jupyterhub/jupyterhub --version=v0.11.0 -f config.yaml -n kubeflow --timeout 180s`
 
