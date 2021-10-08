@@ -19,3 +19,5 @@ Important! You need to use [this config.yaml](https://github.com/konsloiz/master
 `kubectl port-forward -n kubeflow svc/proxy-public 8888:80`
 
 You can access the Kubeflow Pipelines UI at http://localhost:8888/
+
+[This](https://github.com/konsloiz/masters-thesis/blob/main/Dockerfile) is the custom JupyterHub docker image.
