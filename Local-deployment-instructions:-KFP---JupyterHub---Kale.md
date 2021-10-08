@@ -21,3 +21,8 @@ Important! You need to use [this config.yaml](https://github.com/konsloiz/master
 You can access the Kubeflow Pipelines UI at http://localhost:8888/
 
 [This](https://github.com/konsloiz/masters-thesis/blob/main/Dockerfile) is the custom JupyterHub docker image.
+
+## Some notebooks - to test
+
+1. Open-Vaccine
+2. Titanic
