@@ -27,4 +27,6 @@ You can access the Kubeflow Pipelines UI at http://localhost:8888/
 1. [Open-Vaccine](https://github.com/konsloiz/masters-thesis/blob/main/open-vaccine.ipynb)
 2. [Titanic](https://github.com/konsloiz/masters-thesis/blob/main/titanic_dataset_ml.ipynb)
 
+## 4. Serving
 
+[From Notebook to Kubeflow Pipelines to KFServing](http://codelabs.arrikto.com/codelabs/minikf-kale-katib-kfserving/index.html?index=..%2F..index#5)
