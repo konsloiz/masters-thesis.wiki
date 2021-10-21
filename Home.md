@@ -15,4 +15,8 @@
 
 [ 5. Local deployment instructions: KFP JupyterHub Kale ](https://github.com/konsloiz/masters-thesis/wiki/Local-deployment-instructions:-KFP---JupyterHub---Kale)
 
+[ 6. Tasks ](https://github.com/konsloiz/masters-thesis/wiki/6.-Tasks)
+
+
+
 
