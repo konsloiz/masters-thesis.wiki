@@ -51,5 +51,5 @@ kubectl port-forward -n kfserving-system svc/kfserving-models-web-app 5000:80
 
 
 
-
+[KServe](https://kserve.github.io/website/get_started/)
 [From Notebook to Kubeflow Pipelines to KFServing](http://codelabs.arrikto.com/codelabs/minikf-kale-katib-kfserving/index.html?index=..%2F..index#5)
