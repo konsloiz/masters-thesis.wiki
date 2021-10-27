@@ -27,6 +27,29 @@ You can access the Kubeflow Pipelines UI at http://localhost:8888/
 1. [Open-Vaccine](https://github.com/konsloiz/masters-thesis/blob/main/open-vaccine.ipynb)
 2. [Titanic](https://github.com/konsloiz/masters-thesis/blob/main/titanic_dataset_ml.ipynb)
 
-## 4. Serving
+## 4. KFServing
+
+`curl -s "https://raw.githubusercontent.com/kserve/kserve/release-0.7/hack/quick_install.sh" | bash`
+
+`kubectl delete -f https://github.com/kserve/kserve/releases/download/v0.7.0/kserve.yaml`
+
+`kubectl apply -f https://github.com/kubeflow/kfserving/releases/download/v0.6.0/kfserving.yaml`
+
+To enable [Models UI](https://www.kubeflow.org/docs/components/kfserving/webapp/):
+
+``` yaml
+# set the following ENV vars in the app's Deployment
+kubectl edit -n kfserving-system deployments.apps kfserving-models-web-app
+# APP_PREFIX: /
+# APP_DISABLE_AUTH: "True"
+# APP_SECURE_COOKIES: "False"
+
+# expose the app under localhost:5000
+kubectl port-forward -n kfserving-system svc/kfserving-models-web-app 5000:80
+```
+
+
+
+
 
 [From Notebook to Kubeflow Pipelines to KFServing](http://codelabs.arrikto.com/codelabs/minikf-kale-katib-kfserving/index.html?index=..%2F..index#5)
