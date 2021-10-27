@@ -13,7 +13,7 @@
 
 [ 4. Approach 1: Kubeflow Pipelines & KALE ](https://github.com/konsloiz/masters-thesis/wiki/4.-Approach-1:-Kubeflow-Pipelines-&-KALE)
 
-[ 5. Local deployment instructions: KFP JupyterHub Kale ](https://github.com/konsloiz/masters-thesis/wiki/5.-Local-deployment-instructions:-KFP---JupyterHub---Kale--KFServing)
+[ 5. Local deployment instructions: KFP JupyterHub Kale KFServing](https://github.com/konsloiz/masters-thesis/wiki/5.-Local-deployment-instructions:-KFP---JupyterHub---Kale--KFServing)
 
 [ 6. Tasks ](https://github.com/konsloiz/masters-thesis/wiki/6.-Tasks)
 
