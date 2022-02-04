@@ -17,7 +17,7 @@
 
 [ 6. Tasks ](https://github.com/konsloiz/masters-thesis/wiki/6.-Tasks)
 
-[ 6. Quality Check ](https://github.com/konsloiz/masters-thesis/wiki/7.-Quality-Check)
+[ 7. Quality Check ](https://github.com/konsloiz/masters-thesis/wiki/7.-Quality-Check)
 
 
 
